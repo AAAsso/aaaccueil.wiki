@@ -12,6 +12,7 @@ sudo apt-get install php7.0
 ```bash
 sudo apt-get install curl
 sudo apt-get install composer
+sudo apt-get install git
 ```
 
 ## Installer Symfony
