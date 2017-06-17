@@ -2,7 +2,9 @@
 
 # Pages
 ## Accueil
-- Aaaccueil
+Page | Route
+------------ | -------------
+Aaaccueil | url-base
 
 ## Annonces
 - Toutes les annonces
