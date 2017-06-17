@@ -7,13 +7,8 @@ sudo apt-get install nginx
 sudo apt-get install postgresql
 sudo apt-get install php7.0
 ```
-## Documentation pour installer correctement postgresql
+### Documentation pour installer correctement postgresql
 https://help.ubuntu.com/community/PostgreSQL
-(Penser à modifier le fichier app/config/parameters.yml ou à renseigner les infos de BDD lors du 
-```bash
-composer install
-```
-à réaliser plus tard
 
 ## Installer quelques outils utiles par la suite
 ```bash
@@ -47,6 +42,11 @@ git clone https://github.com/AAAsso/aaaccueil.git
 ```bash
 cd aaaccueil
 composer install
+```
+
+## Vérifier les informations de connexion à la BBD
+```bash
+nano app/config/parameters.yml
 ```
 
 ## Vérifier que l'installation est OK
