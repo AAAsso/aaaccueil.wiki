@@ -4,15 +4,15 @@
 ## Accueil
 Page | Route
 ------------ | -------------
-Aaaccueil | url-base
+Aaaccueil | `url-base`
 
 ## Annonces
 Page | Route
 ------------ | -------------
-Toutes les annonces | url-base/liste-annonces
-Détails d'une annonce | url-base/annonce/slug-titre-annonce
-Créer | url-base/annonce/nouveau
-Éditer une annonce | url-base/annonce/editer/slug-titre-annonce
+Toutes les annonces | `url-base/liste-annonces`
+Détails d'une annonce | `url-base/annonce/slug-titre-annonce`
+Créer | `url-base/annonce/nouveau`
+Éditer une annonce | `url-base/annonce/editer/slug-titre-annonce`
 
 ## Applications
 - Voir toutes les applications
@@ -37,9 +37,11 @@ Créer | url-base/annonce/nouveau
 - Créer / éditer un événement 
 
 ## Notifications
-- Voir toutes les notifications
-- Créer une notification (/!\ pas d'édition possible)
-- Détails d'une notification
+Page | Route
+------------ | -------------
+Voir toutes les notifications | `url-base/notifications`
+Créer une notification (/!\ pas d'édition possible) | `url-base/notification/nouveau`
+Détails d'une notification | `url-base/notification/slug-de-la-notification`
 
 ## Profil utilisateur
 - Voir / éditer son profil utilisateur
