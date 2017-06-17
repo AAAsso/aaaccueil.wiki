@@ -7,9 +7,12 @@ Page | Route
 Aaaccueil | url-base
 
 ## Annonces
-- Toutes les annonces
-- Détails d'une annonce
-- Créer / éditer une annonce
+Page | Route
+------------ | -------------
+Toutes les annonces | url-base/liste-annonces
+Détails d'une annonce | url-base/annonce/slug-titre-annonce
+Créer | url-base/annonce/nouveau
+Éditer une annonce | url-base/annonce/editer/slug-titre-annonce
 
 ## Applications
 - Voir toutes les applications
