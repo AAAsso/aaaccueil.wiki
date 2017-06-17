@@ -12,6 +12,7 @@ https://help.ubuntu.com/community/PostgreSQL
 (Penser à modifier le fichier app/config/parameters.yml ou à renseigner les infos de BDD lors du 
 ```bash
 composer install
+```
 à réaliser plus tard
 
 ## Installer quelques outils utiles par la suite
