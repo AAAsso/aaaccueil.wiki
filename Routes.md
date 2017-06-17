@@ -1,0 +1,41 @@
+:information_source: Vous trouverez ici la liste des pages de l'application et leurs routes respectives.
+
+# Pages
+## Accueil
+- Aaaccueil
+
+## Annonces
+- Toutes les annonces
+- Détails d'une annonce
+- Créer / éditer une annonce
+
+## Applications
+- Voir toutes les applications
+- Détails d'une application
+- Créer / éditer une application
+
+## Projets
+- Voir tous les projets
+- Voter pour le prochain projet
+- Voir le projet à venir
+- Voir le projet en cours
+- Détails d'un projet
+- Créer / éditer un projet
+*(note : un seul des menus "voter", "à venir" et "en cours" sera affiché à la fois, en fonction de l'état dans lequel l'équipe se trouve -choix développement, conception ou développement en cours-)*
+
+## Monitoring
+- Tableau de bord du monitoring
+- Une page de monitoring par "monitoring" créé
+
+## Événements
+- Voir tous les événements
+- Créer / éditer un événement 
+
+## Notifications
+- Voir toutes les notifications
+- Créer une notification (/!\ pas d'édition possible)
+- Détails d'une notification
+
+## Profil utilisateur
+- Voir / éditer son profil utilisateur
+- Voir / éditer ses préférences
