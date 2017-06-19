@@ -8,6 +8,7 @@ sudo apt-get install postgres
 sudo -u postgres psql postgres
 ```
 ## Changer le mdp
+### ⚠️ Mot de passe à retenir pour la suite ⚠️ 
 ```bash
 \password postgres
 ```
