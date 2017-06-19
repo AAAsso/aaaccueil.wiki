@@ -71,7 +71,11 @@ database_name: aaaccueildb
 database_user: postgres
 database_password: le_mot_de_passe_défini_plus_haut
 ```
-
+## Créer deux utilisateurs par défaut dans pgadmin3
+```sql
+insert into utilisateur (id, pseudo, mail, mdp) values (1, 'azerty', 'azerty@gmail.com', '-+');
+insert into utilisateur (id, pseudo, mail, mdp) values (2, 'Parmifèr', 'parmifer@gmail.com', 'coin');
+```
 # A faire pour mettre à jour sa BDD après un pull
 ## Mettre à jour le schema de la base de données
 ```bash
