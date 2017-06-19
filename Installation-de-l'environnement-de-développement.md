@@ -5,9 +5,9 @@
 ```bash
 sudo apt-get install nginx
 sudo apt-get install php7.0
+sudo apt-get install postgresql
 ```
-## Installer postgres
-https://github.com/AAAsso/aaaccueil/wiki/Installer-et-configurer-correctement-sa-BDD-postgres
+
 ## Installer quelques outils utiles par la suite
 ```bash
 sudo apt-get install curl
@@ -69,3 +69,6 @@ php bin/symfony_requirements
 ```bash
 php bin/console server:run
 ```
+
+## Installer une base de données en local
+[Installer et configurer correctement sa BDD PostgreSQL](https://github.com/AAAsso/aaaccueil/wiki/Installer-et-configurer-correctement-sa-BDD-postgres)
