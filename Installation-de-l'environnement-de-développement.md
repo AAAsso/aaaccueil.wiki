@@ -1,12 +1,13 @@
 :information_source: Toutes les commandes sont données pour Ubuntu 16.04 à titre d'exemple. Si vous avez une distribution différente, elles peuvent ne pas fonctionner. Dans ce cas, demandez à votre moteur de recherche préféré comment effectuer la tâche décrite.
 
 # Pour installer votre aaaccueil en local :
-## Installer votre LNPP
+## Installer votre LNP
 ```bash
 sudo apt-get install nginx
-sudo apt-get install postgresql
 sudo apt-get install php7.0
 ```
+## Installer postgres
+https://github.com/AAAsso/aaaccueil/wiki/Installer-et-configurer-correctement-sa-BDD-postgres
 ## Installer quelques outils utiles par la suite
 ```bash
 sudo apt-get install curl
@@ -55,6 +56,3 @@ php bin/symfony_requirements
 ```bash
 php bin/console server:run
 ```
-
-## Mettre en place une base de données pour le projet
-https://help.ubuntu.com/community/PostgreSQL
