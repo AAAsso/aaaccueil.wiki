@@ -1,22 +1,22 @@
 Installer postgres
-bash'''
+```bash
 sudo apt-get install postgres
-'''
+```
 Se connecter sur l'utilisateur postgres
-bash'''
+```bash
 sudo -u postgres psql postgres
-'''
+```
 Changer le mdp
-bash'''
+```bash
 \password postgres
-'''
+```
 Entrer Ctrl+D pour retourner sur l'utilisateur courrant
 
 Créer sa BDD (nommée aaaccueildb pour l'exemple)
-bash'''
+```bash
 sudo -u postgres createdb aaaccueildb
-''' 
+```
 Entrer Ctrl+D pour retourner sur l'utilisateur courrant 
-bash'''
+```bash
 sudo apt-get install postgresql-contrib
-'''
+```
