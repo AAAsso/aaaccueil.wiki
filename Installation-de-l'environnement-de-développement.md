@@ -42,11 +42,6 @@ cd aaaccueil
 composer install
 ```
 
-## Vérifier les informations de connexion à la BBD
-```bash
-nano app/config/parameters.yml
-```
-
 ## Vérifier que l'installation est OK
 ```bash
 php bin/symfony_requirements
