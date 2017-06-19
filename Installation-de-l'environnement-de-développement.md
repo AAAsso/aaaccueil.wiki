@@ -7,9 +7,6 @@ sudo apt-get install nginx
 sudo apt-get install postgresql
 sudo apt-get install php7.0
 ```
-### Documentation pour installer correctement postgresql
-https://help.ubuntu.com/community/PostgreSQL
-
 ## Installer quelques outils utiles par la suite
 ```bash
 sudo apt-get install curl
@@ -58,3 +55,6 @@ php bin/symfony_requirements
 ```bash
 php bin/console server:run
 ```
+
+## Mettre en place une base de données pour le projet
+https://help.ubuntu.com/community/PostgreSQL
