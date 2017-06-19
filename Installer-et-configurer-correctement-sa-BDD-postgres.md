@@ -39,6 +39,25 @@ CREATE EXTENSION adminpack;
 ```
 Entrer Ctrl+D pour retourner sur l'utilisateur courant
 
+## Connecter PgAdmin III à la base de données
+```bash
+pgadmin3
+```
+Cliquer sur le bouton `Ajouter une connexion à un serveur` :electric_plug: en haut à gauche.
+
+file:///home/crystale/Images/Capture%20du%202017-06-19%2022-31-31.png
+
+Dans la fenêtre qui s'ouvre, entrez les informations suivantes :
+- **Nom :** Localhost
+- **Hôte :** 127.0.0.1
+- **Port TCP :** 5432
+- **Base maintenance :** postgres
+- **Nom utilisateur :** postgres
+- **Mot de passe :** le mot de passe créé plus haut
+- **Enregistrer le mot de passe :** :ballot_box_with_check: 
+- **Couleur :** :purple_heart: 
+- **Groupe :** Serveurs
+
 # A faire pour mettre à jour sa BDD après un pull
 ## Mettre à jour le schema de la base de données
 ```bash
