@@ -45,7 +45,7 @@ pgadmin3
 ```
 Cliquer sur le bouton `Ajouter une connexion à un serveur` :electric_plug: en haut à gauche.
 
-file:///home/crystale/Images/Capture%20du%202017-06-19%2022-31-31.png
+![](https://img15.hostingpics.net/pics/532756Capturedu20170619223131.png)
 
 Dans la fenêtre qui s'ouvre, entrez les informations suivantes :
 - **Nom :** Localhost
