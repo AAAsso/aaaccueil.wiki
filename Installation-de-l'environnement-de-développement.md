@@ -41,7 +41,24 @@ git clone https://github.com/AAAsso/aaaccueil.git
 cd aaaccueil
 composer install
 ```
-
+## Mettre à jour les informations de connexion à la BBD
+```bash
+nano app/config/parameters.yml
+```
+```bash
+# This file is auto-generated during the composer install
+parameters:
+    database_host: 127.0.0.1
+    database_port: 5432
+    database_name: aaaccueildb
+    database_user: postgres
+    database_password: 'votre_mot_de_passe'
+    mailer_transport: smtp
+    mailer_host: 127.0.0.1
+    mailer_user: null
+    mailer_password: null
+    secret: ThisTokenIsNotSoSecretChangeIt
+```
 ## Vérifier que l'installation est OK
 ```bash
 php bin/symfony_requirements
