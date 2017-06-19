@@ -1,7 +1,7 @@
 # A faire lors de la mise en place de l'environnement
 ## Installer postgres
 ```bash
-sudo apt-get install postgres
+sudo apt-get install postgresql
 ```
 ## Se connecter sur l'utilisateur postgres
 ```bash
