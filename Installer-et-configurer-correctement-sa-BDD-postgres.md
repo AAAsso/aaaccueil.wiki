@@ -58,6 +58,20 @@ Dans la fenêtre qui s'ouvre, entrez les informations suivantes :
 - **Couleur :** :purple_heart: 
 - **Groupe :** Serveurs
 
+## Éditer la configuration de l'AAAccueil pour le linker à la base de données
+
+```bash
+gedit ~/development/aaaccueil/app/config/parameters.yml
+```
+**Remplacer les valeurs par défaut par :**
+```yaml
+database_host: 127.0.0.1
+database_port: 5432
+database_name: aaaccueildb
+database_user: postgres
+database_password: le_mot_de_passe_défini_plus_haut
+```
+
 # A faire pour mettre à jour sa BDD après un pull
 ## Mettre à jour le schema de la base de données
 ```bash
