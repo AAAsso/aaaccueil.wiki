@@ -1,3 +1,4 @@
+# A faire lors de la mise en place de l'environnement
 ## Installer postgres
 ```bash
 sudo apt-get install postgres
@@ -28,4 +29,10 @@ sudo apt-get install pgadmin3
 ```bash
 sudo -u postgres psql
 CREATE EXTENSION adminpack;
+```
+# A faire pour mettre à jour sa BDD après un pull
+## Mettre à jour le schema de la base de données
+```bash
+cd ~/development/aaaccueil
+php bin/console doctrine:schema:update --force
 ```
