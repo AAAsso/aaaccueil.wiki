@@ -45,6 +45,7 @@ composer install
 ```bash
 nano app/config/parameters.yml
 ```
+### Vous devriez avoir un fichier qui ressemble à ça :
 ```bash
 # This file is auto-generated during the composer install
 parameters:
