@@ -14,11 +14,13 @@ sudo -u postgres psql postgres
 ```
 ### Entrer Ctrl+D pour retourner sur l'utilisateur courrant
 
+
 ## Créer sa BDD (nommée aaaccueildb pour l'exemple)
 ```bash
 sudo -u postgres createdb aaaccueildb
 ```
 ### Entrer Ctrl+D pour retourner sur l'utilisateur courrant 
+
 
 ## Installer l'adminpack
 ```bash
