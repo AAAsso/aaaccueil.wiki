@@ -2,6 +2,12 @@
 
 :information_source: Vous trouverez ici toutes les ressources vous aidant à bien travailler sur le projet.
 
+Veuillez vérifier que vous avez bien effectué tous les points de la [mise en place de l'environnement de développement](https://github.com/AAAsso/aaaccueil/wiki#mise-en-place-de-lenvironnement-de-d%C3%A9veloppementtest-en-local) pour pouvoir travailler sur le projet avec nous.
+
+La section [Code](https://github.com/AAAsso/aaaccueil/wiki#code) décrit nos conventions afin d'uniformiser le code au sein de l'application ainsi que les outils développés en interne et comment s'en servir. En cas de question, prenez la bonne habitude de vous y référer en premier lieu :blue_heart:
+
+---
+
 ## Mise en place de l'environnement de développement/test en local
 ### Installation de l'environnement
 [Installation de l'environnement de développement](https://github.com/AAAsso/aaaccueil/wiki/Installation-de-l'environnement-de-d%C3%A9veloppement)
@@ -12,6 +18,8 @@
 ### Jeu de données de test
 
 ### Connexion avec votre clé SSH à Github
+
+---
 
 ## Code
 ### Convention d'écriture
