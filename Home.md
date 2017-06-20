@@ -7,7 +7,7 @@ Veuillez vérifier que vous avez bien effectué tous les points de la [mise en p
 
 La section [Code](https://github.com/AAAsso/aaaccueil/wiki#code) décrit nos conventions afin d'uniformiser le code au sein de l'application ainsi que les outils développés en interne et comment s'en servir. En cas de question, prenez la bonne habitude de vous y référer en premier lieu :blue_heart:
 
----
+![---](https://img4.hostingpics.net/pics/164364separator.png)
 
 ## Mise en place de l'environnement de développement/test en local
 ### Installation de l'environnement
@@ -22,7 +22,7 @@ La section [Code](https://github.com/AAAsso/aaaccueil/wiki#code) décrit nos con
 ### Connexion avec votre clé SSH à Github
 :construction: Work in progress
 
----
+![---](https://img4.hostingpics.net/pics/164364separator.png)
 
 ## Code
 ### Conventions
