@@ -1,5 +1,5 @@
 ![---](https://img4.hostingpics.net/pics/164364separator.png)
-# Tableaux
+# Tableaux [deprecated]
 
 :information_source: nous utilisons un CSS uniforme pour la majorité des tableaux de l'application. Si vous souhaitez créer un tableau qui corresponde à notre standard, veuillez suivre les règles listées ci-dessous.
 
