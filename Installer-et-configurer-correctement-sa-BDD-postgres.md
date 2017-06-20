@@ -1,4 +1,5 @@
-# A faire lors de la mise en place de l'environnement
+![---](https://img4.hostingpics.net/pics/164364separator.png)
+# Installer et configurer correctement sa BDD postgres
 ## Installer postgres
 ```bash
 sudo apt-get install postgresql
