@@ -1,3 +1,4 @@
+![---](https://img4.hostingpics.net/pics/164364separator.png)
 :information_source: Toutes les commandes sont données pour Ubuntu 16.04 à titre d'exemple. Si vous avez une distribution différente, elles peuvent ne pas fonctionner. Dans ce cas, demandez à votre moteur de recherche préféré comment effectuer la tâche décrite.
 
 # Pour installer votre aaaccueil en local :
