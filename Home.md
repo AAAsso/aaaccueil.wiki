@@ -11,7 +11,7 @@ La section [Code](https://github.com/AAAsso/aaaccueil/wiki#code) décrit nos con
 
 ## Mise en place de l'environnement de développement/test en local
 ### Installation de l'environnement de développement
-[:link: Voir la page](https://github.com/AAAsso/aaaccueil/wiki/Installation-de-l'environnement-de-d%C3%A9veloppement)
+[Voir la page](https://github.com/AAAsso/aaaccueil/wiki/Installation-de-l'environnement-de-d%C3%A9veloppement)
 
 ### Configuration de votre Serveur de Gestion de Bases de Données
 [Voir la page](https://github.com/AAAsso/aaaccueil/wiki/Installer-et-configurer-correctement-sa-BDD-postgres)
