@@ -42,7 +42,7 @@ Balise | En cas de | Contraintes
     <tbody>
     {% for element in elements %}
         <tr class="aaa-row-clickable" onclick="window.document.location='{{ path('element_detail', { 'slug': element.slug }) }}';">
-            <td><a href="{{ path('element_detail', { 'slug': element.slug }) }}">{{ element.id }}</a></td>
+            <td>{{ element.id }}</td>
             <td class=" ellipsis" title="{{ element.slug }}">{{ element.slug }}</td>
             <td class=" ellipsis" title="{{ element.titre }}">{{ element.titre }}</td>
             <td class="aaa-date">{% if element.dateCreation %}{{ annonce.dateCreation|date('d M Y') }}<br />{{ annonce.dateCreation|date('H:i') }}{% endif %}</td>
