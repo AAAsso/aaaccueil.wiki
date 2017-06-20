@@ -1,3 +1,4 @@
+![---](https://img4.hostingpics.net/pics/164364separator.png)
 :information_source: Vous trouverez ici la liste des pages de l'application et leurs routes respectives.
 
 # Pages
