@@ -1,3 +1,4 @@
+![---](https://img4.hostingpics.net/pics/164364separator.png)
 # Welcome to the AAAccueil wiki!
 
 :information_source: Vous trouverez ici toutes les ressources vous aidant à bien travailler sur le projet.
