@@ -77,6 +77,14 @@ database_password: le_mot_de_passe_défini_plus_haut
 insert into utilisateur (id, pseudo, mail, mdp) values (1, 'azerty', 'azerty@gmail.com', '-+');
 insert into utilisateur (id, pseudo, mail, mdp) values (2, 'Parmifèr', 'parmifer@gmail.com', 'coin');
 ```
+
+## Mettre à jour le schema de la base de données
+```bash
+cd ~/development/aaaccueil
+php bin/console doctrine:schema:update --force
+```
+
+![---](https://img4.hostingpics.net/pics/164364separator.png)
 # A faire pour mettre à jour sa BDD après un pull
 ## Mettre à jour le schema de la base de données
 ```bash
