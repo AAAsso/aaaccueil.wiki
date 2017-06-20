@@ -10,11 +10,11 @@ La section [Code](https://github.com/AAAsso/aaaccueil/wiki#code) décrit nos con
 ![---](https://img4.hostingpics.net/pics/164364separator.png)
 
 ## Mise en place de l'environnement de développement/test en local
-### Installation de l'environnement
-[Installation de l'environnement de développement](https://github.com/AAAsso/aaaccueil/wiki/Installation-de-l'environnement-de-d%C3%A9veloppement)
+### Installation de l'environnement de développement
+[Voir la page](https://github.com/AAAsso/aaaccueil/wiki/Installation-de-l'environnement-de-d%C3%A9veloppement)
 
 ### Configuration de votre Serveur de Gestion de Bases de Données
-[Configuration de PostgreSQL en local](https://github.com/AAAsso/aaaccueil/wiki/Installer-et-configurer-correctement-sa-BDD-postgres)
+[Voir la page](https://github.com/AAAsso/aaaccueil/wiki/Installer-et-configurer-correctement-sa-BDD-postgres)
 
 ### Jeu de données de test
 :construction: Work in progress
@@ -27,7 +27,10 @@ La section [Code](https://github.com/AAAsso/aaaccueil/wiki#code) décrit nos con
 ## Code
 ### Conventions
 #### Organisation des fichiers
-:construction: Work in progress
+[Voir la page](https://github.com/AAAsso/aaaccueil/wiki/Architecture-des-fichiers)
+
+#### Routes
+[Voir la page](https://github.com/AAAsso/aaaccueil/wiki/Routes)
 
 #### Écriture
 PHP :construction: Work in progress
