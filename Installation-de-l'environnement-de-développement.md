@@ -69,6 +69,3 @@ php bin/symfony_requirements
 ```bash
 php bin/console server:run
 ```
-
-## Installer une base de données en local
-[Installer et configurer correctement sa BDD PostgreSQL](https://github.com/AAAsso/aaaccueil/wiki/Installer-et-configurer-correctement-sa-BDD-postgres)
