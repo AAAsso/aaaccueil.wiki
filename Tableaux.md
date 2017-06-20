@@ -5,7 +5,7 @@
 
 ## CSS
 
-Le fichier CSS concernant les tableaux se trouve dans `aaaccueil/web/css/global/table.css`. Pour toute modification devant toucher tous les tableaux, prière d'éditer ce fichier.
+Le fichier CSS concernant les tableaux se trouve dans `aaaccueil/web/css/global/taaable.css`. Pour toute modification devant toucher tous les tableaux, prière d'éditer ce fichier.
 
 ## TWIG
 ### Règles
