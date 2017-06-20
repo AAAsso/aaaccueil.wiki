@@ -1,3 +1,4 @@
+![---](https://img4.hostingpics.net/pics/164364separator.png)
 # Architecture des fichiers
 
 ## HTML
