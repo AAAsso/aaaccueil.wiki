@@ -16,13 +16,22 @@ La section [Code](https://github.com/AAAsso/aaaccueil/wiki#code) décrit nos con
 [Configuration de PostgreSQL en local](https://github.com/AAAsso/aaaccueil/wiki/Installer-et-configurer-correctement-sa-BDD-postgres)
 
 ### Jeu de données de test
+:construction: Work in progress
 
 ### Connexion avec votre clé SSH à Github
+:construction: Work in progress
 
 ---
 
 ## Code
-### Convention d'écriture
+### Conventions
+#### Organisation des fichiers
+:construction: Work in progress
+
+#### Écriture
+PHP :construction: Work in progress
+JS :construction: Work in progress
+CSS :construction: Work in progress
 
 ### Outils internes
-Tableaux
+Tableaux :construction: Work in progress
