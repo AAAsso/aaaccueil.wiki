@@ -7,7 +7,8 @@ cd ~/development/aaaccueil/
 ```bash
 php bin/console generate:doctrine:entity
 ```
-Après avoir lancé la commande, doctrine va vous demander dans quel Bundle vous voulez générer l'entité, ainsi que le nom de l'entité (sous la forme **Bundle:Entite**. Sauf exception, ça sera toujours dans **AppBundle**.
+Après avoir lancé la commande, doctrine va vous demander dans quel Bundle vous voulez générer l'entité, ainsi que le nom de l'entité (sous la forme **Bundle:Entite**).
+Sauf exception, ça sera toujours dans **AppBundle**.
 ```bash
 AppBundle:NomEntite
 ```
