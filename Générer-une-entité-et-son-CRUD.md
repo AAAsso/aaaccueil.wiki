@@ -27,7 +27,7 @@ unique[false]: true
 ```
 Bien évidemment il faudra répéter jusqu'à ce que vous ayez défini tous vos champs.
 ## Choisir le format du mapping ORM
-Pour faire la relation entre l'entité PHP et la table en BDD, doctrine à besoin de faire une correspondance. C'est le mapping. Pour se faire, je recommande les annotations.
+Pour faire la relation entre l'entité PHP et la table en BDD, doctrine a besoin de faire une correspondance. C'est le mapping. Pour se faire, je recommande **les annotations**.
 De cette façon, les informations de mapping se trouvent dans le même fichier de classe de l'entité, ce qui est plus pratique à gérer que sur un fichier différent.
 ```bash
 format[annotation]: annotation
