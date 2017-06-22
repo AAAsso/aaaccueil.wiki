@@ -7,20 +7,28 @@ cd ~/development/aaaccueil/
 ```bash
 php bin/console generate:doctrine:entity
 ```
+## Choisir le Bundle et le nom de l'entité
 Après avoir lancé la commande, doctrine va vous demander dans quel Bundle vous voulez générer l'entité, ainsi que le nom de l'entité (sous la forme **Bundle:Entite**).
 Sauf exception, ça sera toujours dans **AppBundle**.
 ```bash
 AppBundle:NomEntite
 ```
+## Décrire l'entité
 Doctrine va avoir besoin de la liste des champs et leurs caractéristiques qui vont constituer votre entité.
 Certaines caractéristique auront des valeurs par défaut, définies entre [ ].
 Par défaut, le champs id sera généré en tant que clef primaire, pas besoin de l'ajouter.
 *Exemple, avec le champ "pseudo" qui est une chaîne de caractères obligatoire et unique :*
-
 ```bash
 field: pseudo
 type: string
+lenght[255]: 200
 nullable[true]: true
 unique[false]: true
 ```
+Bien évidemment il faudra répéter jusqu'à ce que vous ayez défini tous vos champs.
+## Choisir le format du mapping ORM
+Pour faire la relation entre l'entité PHP et la table en BDD, doctrine à besoin de faire une correspondance. C'est le mapping. Pour se faire, je recommande les annotations.
+De cette façon, les informations de mapping se trouvent dans le même fichier de classe de l'entité, ce qui est plus pratique à gérer que sur un fichier différent.
+```bash
+format[annotation]: annotation
 ```
