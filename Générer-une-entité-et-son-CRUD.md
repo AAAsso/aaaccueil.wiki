@@ -4,11 +4,12 @@
 cd ~/development/aaaccueil/
 ```
 ## Commencer la génération
+La génération se fait de façon interactive. Par conséquent, la génération est assez aisée puisque doctrine vous guide tout le long.
 ```bash
 php bin/console generate:doctrine:entity
 ```
 ## Choisir le Bundle et le nom de l'entité
-Après avoir lancé la commande, doctrine va vous demander dans quel Bundle vous voulez générer l'entité, ainsi que le nom de l'entité (sous la forme **Bundle:Entite**).
+Après avoir lancé la commande, doctrine va vous demander dans quel Bundle vous voulez générer l'entité, ainsi que le nom de l'entité (sous la forme **Bundle:Entité**).
 Sauf exception, ça sera toujours dans **AppBundle**.
 ```bash
 AppBundle:NomEntite
@@ -32,3 +33,8 @@ De cette façon, les informations de mapping se trouvent dans le même fichier d
 ```bash
 format[annotation]: annotation
 ```
+## Confirmer la génération
+Une fois toutes les informations entrées, doctrine vous affiche un message de confirmation.
+Il suffit d'appuyer sur **"Entrée"** pour valider la génération (yes étant la valeur par défaut).
+# Générer les
+## Se placer dans le répertoire du projet
