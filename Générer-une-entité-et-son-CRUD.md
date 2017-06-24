@@ -28,9 +28,9 @@ Par défaut, le champs id sera généré en tant que clef primaire, pas besoin d
 ```bash
 New field name (press <return> to stop adding fields): pseudo
 Field type: string
-Field lenght[255]: 200
-nullable[false]: true
-unique[false]: true
+Field lenght [255]: 200
+Is nullable [false]: true
+unique [false]: true
 ```
 Bien évidemment il faudra répéter jusqu'à ce que vous ayez défini tous vos champs.
 Comme doctrine vous l'indique, appuyez sur **"Entrée"** une fois que c'est le cas.
@@ -40,5 +40,28 @@ Il suffit d'appuyer sur **"Entrée"** pour valider la génération (yes étant l
 ```bash
 Do you confirm generation [yes]? yes 
 ```
-# Générer les
+# Générer le CRUD
 ## Se placer dans le répertoire du projet
+```bash
+cd ~/development/aaaccueil/
+```
+## Commencer la génération
+Comme pour l'entité, la génération du CRUD se fait de façon interactive.
+```bash
+php bin/console generate:doctrine:crud
+```
+## Choisir l'entité dont vous voulez générer le CRUD
+```bash
+The Entity shorcut name: AppBundle:NomEntite
+```
+## Générer les actions d'écriture ?
+Ici, vous avez le choix de ne générer que les actions de visualisation de l'entité (Détail + Liste) ou bien de générer également les actions d'écriture (Nouveau + Editer + Supprimer).
+Dans le premier cas il faut répondre **"no"** et dans le second, **"yes"**.
+Généralement, on répondra **"yes"**.
+```bash
+Do you want to generate the write action[no]: yes
+```
+## Choisir le format du mapping ORM
+```bash
+Configuration format (yml, xml, php, or annotation)[annotation]: annotation
+```
