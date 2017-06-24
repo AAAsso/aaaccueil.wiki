@@ -29,7 +29,7 @@ Par défaut, le champs id sera généré en tant que clef primaire, pas besoin d
 New field name (press <return> to stop adding fields): pseudo
 Field type: string
 Field lenght[255]: 200
-nullable[true]: true
+nullable[false]: true
 unique[false]: true
 ```
 Bien évidemment il faudra répéter jusqu'à ce que vous ayez défini tous vos champs.
