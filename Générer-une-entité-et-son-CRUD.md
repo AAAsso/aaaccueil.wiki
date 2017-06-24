@@ -28,13 +28,13 @@ Certaines caractéristique auront des valeurs par défaut, définies entre [ ].
 
 Par défaut, le champs id sera généré en tant que clef primaire, pas besoin de l'ajouter.
 
-*Exemple, avec le champ "pseudo" qui est une chaîne de caractères obligatoire et unique :*
+*Exemple, avec le champ "pseudo" qui est une chaîne de caractères obligatoire et non unique :*
 ```bash
 New field name (press <return> to stop adding fields): pseudo
 Field type: string
 Field lenght [255]: 200
 Is nullable [false]: true
-unique [false]: true
+unique [false]: false
 ```
 Bien évidemment il faudra répéter jusqu'à ce que vous ayez défini tous vos champs.
 
