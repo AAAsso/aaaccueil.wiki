@@ -67,11 +67,15 @@ php bin/console doctrine:shema:update --force
 - On regarde ce qu'il y a écrit dans l'issue et on vérifie que chez soi, ça marche bien.
 
 **Si ça marche**
+
 => on ajoute un commentaire sur l'issue "Testé : ça marche" et on clique sur "Close and comment"
+
 => on retourne dans le Projet correspondant au sprint en cours et on déplace l'issue dans la colonne "Validé"
 
 **Si ça ne marche pas**
+
 => on ajoute un commentaire sur l'issue en suivant ce modèle : https://github.com/AAAsso/aaaccueil/issues/16
+
 => on retourne dans le Projet correspondant au sprint en cours et on déplace l'issue dans la colonne "À faire"
 
 ### Validation du sprint par les utilisateurs
