@@ -32,6 +32,30 @@ Puis ouvrir http://127.0.0.1:8000 dans votre navigateur.
 
 ![---](https://img4.hostingpics.net/pics/164364separator.png)
 
+:information_source: Vous pouvez à tout moment rajouter des idées au [backlog du projet](https://docs.google.com/spreadsheets/d/1yCjzkPRdIfN8PVbeURTcSsptySYbg99LmE7mK8ERWXc).
+
+## Procédure de développement
+### Mise en place du sprint
+- On créer sur Github une Milestone et un Projet pour la version de l'AAAccueil.
+- On vote pour les features en leur donnant une note de 0 à 10 calculée en faisant la moyenne des notes données par les gens (de 0 à 10 également) sur le backlog.
+- On estime la difficulté des features les plus populaires (`Easy money`, `Relativement ok`, `Relou.rar` ou `щ（ﾟДﾟщ）`) sur le backlog.
+- En fonction de la durée voulue pour le sprint et de la difficulté des features, on en choisit un certain nombre (parmi les plus populaires).
+- Pour chacune d'entre elle, on crée une issue sur Github en lui appliquant le label `i- amélioration` (`i-` pour `interne`).
+- On ajoute ces issues à la Milestone du sprint.
+- On ajoute ces issues au Projet du sprint dans la colonne `À faire`.
+- On annonce sur le Mattermost que c'est parti !
+
+### Développement et tests en local
+:construction: Work in progress
+
+### Validation du sprint par les utilisateurs
+:construction: Work in progress
+
+### Mise en prod
+:construction: Work in progress
+
+![---](https://img4.hostingpics.net/pics/164364separator.png)
+
 ## Code
 ### Conventions
 #### Organisation des fichiers
