@@ -22,6 +22,14 @@ La section [Code](https://github.com/AAAsso/aaaccueil/wiki#code) décrit nos con
 ### Connexion avec votre clé SSH à Github
 :construction: Work in progress
 
+### Mise en marche du serveur web local
+```bash
+cd ~/development/aaaccueil
+php bin/console server:run
+```
+
+Puis ouvrir http://127.0.0.1:8000 dans votre navigateur.
+
 ![---](https://img4.hostingpics.net/pics/164364separator.png)
 
 ## Code
